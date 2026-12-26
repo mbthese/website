@@ -1,20 +1,28 @@
 ---
 title: "Marion Boisseaux"
 subtitle: "Plant functional ecologist · CEFE-CNRS, Montpellier"
-about:
-  template: trestles
 ---
 
-## Biography
+:::: {.columns}
 
-::: {.clearfix}
-![](img/logo.jpeg){fig-alt="Portrait of Marion Boisseaux" style="float: left; width: 180px; height: 180px; object-fit: cover; border-radius: 50%; margin: 0 1.5rem 1rem 0;"}
+::: {.column width="47%"}
+![](img/logo.jpg){fig-alt="Portrait of Marion Boisseaux" width="100%"}
+:::
+
+::: {.column width="6%"}
+:::
+
+::: {.column width="47%"}
+## Biography
 
 Hi! I'm Marion, a postdoctoral researcher in functional ecology at CEFE (CNRS) in Montpellier, France. I currently work on the functional ecology of alpine mountain grasslands and functional spaces of organisms.
 
 I completed my PhD in tropical ecology on the functional strategies and microbiota of tropical tree species in the context of climate change. I have since studied leaf hydraulics and thermal sensitivity in C3 and C4 grasses in California.
+
+I also co-founded Petiole | Art and Ecology Lab with artist-researcher Antía Iglesias.
 :::
 
+::::
 ## Interests
 
 - Plant functional ecology

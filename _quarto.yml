@@ -4,7 +4,6 @@ project:
   output-dir: docs
   resources:
     - img/
-    - data/
 
 website:
   title: "CV Marion Boisseaux"
@@ -26,8 +25,7 @@ website:
 
 format:
   html:
-    theme:
-      - minty
+    theme: cosmo
     css: styles.css
     toc: false
 
