@@ -6,6 +6,5 @@ outputs/
 *.html
 site_libs/
 .vscode/
-build/
 
 /.quarto/
