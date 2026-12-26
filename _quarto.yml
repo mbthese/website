@@ -11,17 +11,17 @@ website:
   navbar:
     logo: img/logo.jpeg
     left:
-      - href: pages/index.qmd
+      - href: index.qmd
         text: Home
-      - href: pages/publications.qmd
+      - href: publications.qmd
         text: Publications
-      - href: pages/talks.qmd
+      - href: talks.qmd
         text: Talks
-      - href: pages/courses.qmd
+      - href: courses.qmd
         text: Courses
-      - href: pages/cv.qmd
+      - href: cv.qmd
         text: CV
-      - href: pages/contact.qmd
+      - href: contact.qmd
         text: Contact
 
 format:
