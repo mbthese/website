@@ -7,32 +7,22 @@ project:
     - data/
 
 website:
-  title: "Vigie-Crêperie"
+  title: "CV Marion Boisseaux"
   navbar:
-    logo: img/logo_vn.jpeg
+    logo: img/logo.jpeg
     left:
       - href: pages/index.qmd
         text: Home
-      - href: pages/salee.qmd
-        text: Les salées
-      - href: pages/sucree.qmd
-        text: Les sucrées
-      - href: pages/cidre.qmd
-        text: Les cidres
+      - href: pages/publications.qmd
+        text: Publications
+      - href: pages/talks.qmd
+        text: Talks
+      - href: pages/courses.qmd
+        text: Courses
+      - href: pages/cv.qmd
+        text: CV
       - href: pages/contact.qmd
-        text: Contactez nous
-      - href: pages/lateam.qmd
-        text: La Team
-      - href: pages/recrutement.qmd
-        text: Rejoignez-nous
-  # body-footer:
-  #   Cette page vous est proposée par <email>
-  announcement: 
-   icon: info-circle
-   dismissable: true
-   content: "**Ouverture prochaine** La vigie-crêperie ouvrira prochainement ses portes. Soyez patient.es!"
-   type: primary
-   position: below-navbar
+        text: Contact
 
 format:
   html:

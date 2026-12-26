@@ -1,38 +1,77 @@
 ---
-title: "Contactez-nous !"
+title: "La team"
+format: html
 ---
 
-::::{.column width="20%"}
-![](../img/contact_us.jpg)
-::::
+# Rencontrez nous!
 
-**Notre maître-crêpier** : Ferdinan Petit (ferdinand.petit\@mnhn.fr)
+```{dot}
+graph G {
+  layout=neato
 
-**Relations avec les producteurs** : Zoé Blier (zoe.blier\@mnhn.fr)
+  Zoe [shape=diamond]
+  Ferdinand [shape=box]
+  Tiphaine [shape=circle]
+  Jonathan [shape = circle]
+  Marion [shape = circle]
 
-**Gourmandise des consommateurs** : Tiphaine Devaux (tiphaine.devaux\@mnhn.fr)
+  Zoe -- {Jonathan, Ferdinand, Tiphaine, Marion} 
+  Ferdinand -- Serveur
+  }
+```
 
-**Gestion des ressources humaines** : Marion Boisseaux (marionboisseaux\@gmail.com)
+# Qui fait quoi?
+```{dot}
+digraph D {
 
-**Pour tout autre renseignements** : Jonathan Monsinjon (jonathan.monsinjon\@gmail.com)
+  node [shape=plaintext fontname="Sans serif" fontsize="8"];
 
-::::{.columns}
+  task_Zoe [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Zoe</b></td></tr>
+     <tr><td align="left">Propriétaire de la crêperie</td></tr>
+   </table>>];
 
-:::{.column width="20%"}
+  task_Ferdinand [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Ferdinand</b></td></tr>
+     <tr><td align="left">Associé</td></tr>
+     <tr><td align="left">Dirige un serveur</td></tr>
+   </table>>];
 
-:::
+  task_Tiphaine [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Tiphaine</b></td></tr>
+     <tr><td align="left">Associée</td></tr>
+     <tr><td align="left"><font color="darkgreen">Créatrice de recette de crêpes</font></td></tr>
+   </table>>];
 
-:::{.column width="60%"}
-[Nous vous attendons ici 👇]{style="font-size: 2em;"}
-:::
+  task_cuisinier [ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Serveur</b></td></tr>
+     <tr><td align="left">...peut-être vous? On recrute!</td></tr>
+   </table>>];
 
-:::{.column width="20%"}
+  task_Jonathan[ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Jonathan</b></td></tr>
+     <tr><td align="left">Associé</td></tr>
+     <tr><td align="left"><font color="red">Maintien site web</font></td></tr>
+   </table>>];
 
-:::
+  task_Marion[ label=<
+   <table border="1" cellborder="0" cellspacing="1">
+     <tr><td align="left"><b>Marion</b></td></tr>
+     <tr><td align="left">Associée</td></tr>
+     <tr><td align="left"><font color="blue">RH</font></td></tr>
+   </table>>];
 
-::::
 
-```{r, echo=FALSE}
-source(here::here("analyses", "contact_webpage.R"))
-create_interactive_map(longitude=longitude, latitude=latitude)
+  task_Zoe      -> task_Ferdinand;
+  task_Ferdinand -> task_cuisinier;
+  task_Zoe  -> task_Tiphaine;
+  task_Zoe       -> task_Jonathan;
+  task_Zoe        -> task_Marion;
+
+}
 ```
