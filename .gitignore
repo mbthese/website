@@ -7,3 +7,5 @@ outputs/
 site_libs/
 .vscode/
 build/
+
+/.quarto/

@@ -1,5 +1,6 @@
 ---
-title: Les Crêpes salées
+title: "Publications"
+format: html
 ---
 
 <header>
