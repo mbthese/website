@@ -144,7 +144,7 @@ Supervisors: J. Lartigue and A. Thongo
 ### Master thesis : Study of bacterial signals in the nitrogen-fixing symbiosis Casuarina/Frankia.
 ::: {.columns}
 ::: {.column width="20%"}
-![](img/ird.png){fig-alt="IRD logo" width="70%"}
+![](img/ird.png){fig-alt="IRD logo" width="50%"}
 :::
 ::: {.column width="80%"} 
 Supervisors: V. Hocher, D. Gully and A.Carre-Mlouka
@@ -154,7 +154,7 @@ Supervisors: V. Hocher, D. Gully and A.Carre-Mlouka
 ### Research internship : Transient expression of recombinant proteins in Nicotiana benthamina. 
 ::: {.columns}
 ::: {.column width="20%"}
-![](img/u-laval.png){fig-alt="U Laval logo" width="80%"}
+![](img/u-laval.png){fig-alt="U Laval logo" width="70%"}
 :::
 ::: {.column width="80%"} 
 Supervisors: D. Michaud 
@@ -164,7 +164,7 @@ Supervisors: D. Michaud
 ### Internship : Maintenance of orchid greenhouses, laboratory work on orchid taxonomy. 
 ::: {.columns}
 ::: {.column width="20%"}
-![](img/lankester.png){fig-alt="Jardin Botanico de Lankester logo" width="70%"}
+![](img/lankester.png){fig-alt="Jardin Botanico de Lankester logo" width="50%"}
 :::
 ::: {.column width="80%"} 
 Supervisors: F. Pupulin
