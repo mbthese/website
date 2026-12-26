@@ -8,7 +8,7 @@ I collaborate with artist-researcher Antía Iglesias, PhD, with whom I co-founde
 *in progress* **[The Ecology of Outliers: Rarity in (re)imagined Ecosystems]**\
 Role: art curator
 
-*What happens to the rare when environments change? And what new forms of biodiversity might emerge from what already exists?*
+[*What happens to the rare when environments change? And what new forms of biodiversity might emerge from what already exists?*] {style="color: #fdd81f;"}
 
 Starting with ten plant species, ecological and perceptive traits are recombined into 100 imagined species, made tangible by transforming plant biomass combinations into around 800 biobased material samples. Through Principal Component Analysis (PCA), these speculative species are mapped into a physical landscape where data and matter intersects. The project draws on research by Boisseaux at the FREE Group, Montpellier, and Iglesias at the Dx5 and AF4 Research Units, Universidad de Vigo, and in EcoBDLab, Universidad Europea de Madrid, extending the material research initiated at the ECOMAT project (2024).
 
@@ -17,7 +17,7 @@ Starting with ten plant species, ecological and perceptive traits are recombined
 A biodiversity neither entirely observed nor entirely invented—a space for other possible futures.
 
 Project presented:
-- to the FREE Group at the [CESAB](https://www.fondationbiodiversite.fr/en/about-the-foundation/le-cesab/)
+- to the FREE Group at the [CESAB](https://www.fondationbiodiversite.fr/en/about-the-foundation/le-cesab/)  
 - at the *Making futures* conference, [Making Futures](https://makingfutures.org.uk/)
 
 [Instagram of the Artist](https://www.instagram.com/p/Dee3J2mjPlO/)
@@ -28,7 +28,7 @@ Project presented:
 *The art and science behind more-than-human systems*\
 Exhibition at the Luckman Gallery · Role: art curator
 
-Becoming With: Reading the Grasses
+Becoming With: Reading the Grasses] {style="color: #ff2dc0;"}
 
 As artists, we are drawn to the visible: the delicate structure of a leaf, the poetic potential of a stem, the silent beauty of form. As ecophysiologists, we peer into the unseen, seeking to understand the inner processes of plants and how they respond to their environments. When these two ways of seeing converge, something new emerges — a space for shared inquiry, wonder, and speculation. This exhibition is the result of a collaborative dialogue between science and art.
 
@@ -42,8 +42,10 @@ Grounded in ongoing research by the Scoffoni Lab at Cal State LA the show invite
 **An art-science project for the comprehension of Amazonian tree seedlings**\
 Exhibition at the CEBA annual conference · Role: art curator
 
-[Video to the project](https://youtu.be/OK4uS8NsXKQ)
-[Multidimensionality](https://antiaiglesias.com/the-multidimensionality-of-the-plant/)
+[We mixed together our experience in art and in ecology to experiment how interdisciplinary languages could be mixed and hybridized to obtain more complex and rounded approximations to the vegetal world.] {style="color: #1eac20;"}
+
+[Video to the project](https://youtu.be/OK4uS8NsXKQ) \ 
+[Multidimensionality](https://antiaiglesias.com/the-multidimensionality-of-the-plant/) \ 
 [Subjective Nature](https://antiaiglesias.com/subjective-nature/)
 
 ## Book
