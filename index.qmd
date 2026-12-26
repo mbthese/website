@@ -6,7 +6,7 @@ subtitle: "Plant functional ecologist · CEFE-CNRS, Montpellier"
 :::: {.columns}
 
 ::: {.column width="47%"}
-![](docs/img/logo.jpg){fig-alt="Portrait of Marion Boisseaux" width="100%"}
+![](img/logo.jpg){fig-alt="Portrait of Marion Boisseaux" width="90%"}
 :::
 
 ::: {.column width="6%"}
@@ -35,41 +35,41 @@ I also co-founded Petiole | Art and Ecology Lab with artist-researcher Antía Ig
 ## Education
 
 :::: {.columns}
-::: {.column width="30%"}
+::: {.column width="20%"}
 ![](img/ecofog.png){fig-alt="EcoFoG logo" width="46%"}
 ![](img/univ-guyane.jpg){fig-alt="University of French Guiana logo" width="46%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 - **PhD in Tropical Ecology**, 2020–2023\
   University of French Guiana, UMR EcoFoG
 :::
 ::::
 
 ::: {.columns}
-::: {.column width="30%"}:
+::: {.column width="20%"}:
 ![](img/agroparistech.png){fig-alt="AgroParisTech logo" width="100%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 - **Engineering degree, 3rd year: tropical forest ecosystems**, 2017–2018\
   AgroParisTech, Montpellier
 :::
 ::::
 
 ::: {.columns}
-::: {.column width="30%"}
+::: {.column width="20%"}
 ![](img/wageningen.png){fig-alt="Wageningen logo" width="100%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 - **Study semester (Erasmus)**, 2016\
   Wageningen University, The Netherlands
 :::
 ::::
 
 ::: {.columns}
-::: {.column width="30%"}
+::: {.column width="20%"}
 ![](img/aco.png){fig-alt="ACO logo" width="100%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 - **Engineering school, 1st and 2nd years: horticulture and landscaping**, 2015–2017\
   Agrocampus-Ouest, Angers
 :::
@@ -79,11 +79,11 @@ I also co-founded Petiole | Art and Ecology Lab with artist-researcher Antía Ig
 
 ### Postdoctoral researcher: functional ecology of alpine grasslands
 ::: {.columns}
-::: {.column width="30%"}:
+::: {.column width="20%"}:
 ![](img/cnrs.png){fig-alt="CNRS logo" width="35%"}
 ![](img/cefe.png){fig-alt="CEFE logo" width="46%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 CNRS, UMR CEFE\
 *January 2026 – present · Montpellier, France*
 :::
@@ -91,10 +91,10 @@ CNRS, UMR CEFE\
 
 ### Postdoctoral researcher: plant hydraulics
 ::: {.columns}
-::: {.column width="30%"}
+::: {.column width="20%"}
 ![](img/calstatela.png){fig-alt="CalState LA logo" width="50%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 California State University, Scoffoni Lab\
 *October 2024 – December 2025 · USA*
 :::
@@ -102,10 +102,10 @@ California State University, Scoffoni Lab\
 
 ### Postdoctoral researcher: drought resilience of tropical trees
 ::: {.columns}
-::: {.column width="30%"}
+::: {.column width="20%"}
 ![](img/inrae.png){fig-alt="INRAE logo" width="60%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 INRAE, UMR BIOGECO\
 *May 2024 – July 2024 · Bordeaux, France*
 :::
@@ -114,10 +114,10 @@ INRAE, UMR BIOGECO\
 
 ### PhD student: functional strategies and microbiota of tropical trees
 ::: {.columns}
-::: {.column width="30%"}
+::: {.column width="20%"}
 ![](img/univ-guyane.jpg){fig-alt="UG logo" width="60%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 University of French Guiana, UMR EcoFoG\
 *2020 – 2023 · Kourou, French Guiana*
 :::
@@ -126,10 +126,10 @@ University of French Guiana, UMR EcoFoG\
 
 ### Development and environmental officer
 ::: {.columns}
-::: {.column width="30%"}
+::: {.column width="20%"}
 ![](img/onf.png){fig-alt="ONF logo" width="80%"}
 :::
-::: {.column width="70%"}
+::: {.column width="80%"}
 Office National des Forêts\
 *2019 – 2020 · Mayotte*
 :::
