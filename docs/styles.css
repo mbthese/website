@@ -1,10 +1,13 @@
 /* css styles */
-/* Titres en noir */
-h1, h1.title, h2 {
-  color: #000000;
+p {
+  text-align: justify;
 }
 
-/* Sous-titres en gris */
-.quarto-title .subtitle, p.subtitle, h3, h4 {
-  color: #6c757d;
+h2 {
+  color:  var(--bs-info);
+  border-bottom:0px ;
+}
+
+h1 {
+  color: var(--bs-primary);
 }
