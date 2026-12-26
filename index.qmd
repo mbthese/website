@@ -92,7 +92,7 @@ CNRS, UMR CEFE\
 ### Postdoctoral researcher: plant hydraulics
 ::: {.columns}
 ::: {.column width="30%"}
-![](img/calstatela.png){fig-alt="CalState LA logo" width="60%"}
+![](img/calstatela.png){fig-alt="CalState LA logo" width="50%"}
 :::
 ::: {.column width="70%"}
 California State University, Scoffoni Lab\
@@ -127,7 +127,7 @@ University of French Guiana, UMR EcoFoG\
 ### Development and environmental officer
 ::: {.columns}
 ::: {.column width="30%"}
-![](img/onf.png){fig-alt="ONF logo" width="100%"}
+![](img/onf.png){fig-alt="ONF logo" width="80%"}
 :::
 ::: {.column width="70%"}
 Office National des Forêts\
