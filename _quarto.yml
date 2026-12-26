@@ -1,7 +1,7 @@
 project:
   type: website
   execute-dir: project
-  output-dir: build
+  output-dir: docs
   resources:
     - img/
     - data/
