@@ -6,7 +6,7 @@ subtitle: "Plant functional ecologist · CEFE-CNRS, Montpellier"
 :::: {.columns}
 
 ::: {.column width="47%"}
-![](img/logo.jpg){fig-alt="Portrait of Marion Boisseaux" width="100%"}
+![](docs/img/logo.jpg){fig-alt="Portrait of Marion Boisseaux" width="100%"}
 :::
 
 ::: {.column width="6%"}
