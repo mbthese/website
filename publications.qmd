@@ -1,60 +1,37 @@
+
 ---
 title: "Publications"
-format: html
 ---
-
-<header>
-  <img src="/img/Crepe_salee.jpg" alt="Description de l'en-tête" style="width: 100%; height: auto; max-height: 300px; object-fit: cover;">
-</header>
-\
-Une recette ancestrale de galette transmise de générationn en génration. Galettes faites avec **amour** et beaucoup de **beurre** !
-
-## Les incontournables
-Des classiques parmi les classiques
-
-::: {.list-table header-rows=0}
-- - jambon, emmental 
-  - 2€
-
-- - jambon, oeuf, emmental 
-  - 2,5€
-
-- - jambon oeuf, champignon, emmental
-  - 3€
-
-- - oeuf, champignon, emmental
-  - 3€
-
-- - chèvre, épinard, oeuf
-  - 3€
-
-- - chèvre, miel, noix 
-  - 3€
-:::
-
-## Les gourmandes
-Pour les papilles les plus aiguisées
-
-::: {.list-table header-rows=0}
-- - emmental, gorgonzola, mozzarella, chèvre 
-  - 5€
-
-- - champignon, chèvre, poivrons, oignons 
-  - 5€
-
-- - ratatouille, oeuf, chèvre   
-  - 5,5€
-
-- - saucisse de Guéméné, oignons confits
-  - 6€
-
-- - à composer sois même (5 ingrédients)  
-  - 6€
-:::
-
-## La crêpe du moment !
-
-::: {.list-table header-rows=0}
-- - butternut, oignon, feta, roquette
-  - 5€
-:::
+ 
+## Preprints
+ 
+**Boisseaux, M.**, Goret, J.-Y., Burban, B., Troispoux, V., Bordes, A., Cazal, J., Cazal, S.-O., Coste, S., Stahl, C., & Schimann, H. (2026). [Longer projected droughts will impair the recovery of tropical seedlings and their leaf microbiota](https://doi.org/10.64898/2026.08.26.746266). *bioRxiv*. Submitted for peer review at PCI Ecology.
+ 
+## Journal articles
+ 
+### 2026
+ 
+**Boisseaux, M.**, Nada, M., Albuquerque, C., Gomez, J., Garcia, L., Amitrano, C., Browne, M., McElrone, A. J., Sack, L., & Scoffoni, C. (2026). [Stronger drought tolerance in C4 compared to C3 grass crops is achieved via both avoidance and resistance strategies](https://doi.org/10.1093/jxb/erag393). *Journal of Experimental Botany*, erag393.
+ 
+### 2025
+ 
+**Boisseaux, M.**, Nemetschek, D., Baraloto, C., Burban, B., Casado-Garcia, A., Cazal, J., Clément, J., Derroire, G., Fortunel, C., Goret, J.-Y., Heras, J., Jaouen, G., Maréchaux, I., Scoffoni, C., Vieilledent, G., Vleminckx, J., Coste, S., Schimann, H., & Stahl, C. (2025). [Shifting trait coordination along a soil-moisture-nutrient gradient in tropical forests](https://doi.org/10.1111/1365-2435.14679). *Functional Ecology*, 39(1), 21–37.\
+[Shortlisted article (13th/70th) for the Haldane Prize 2025. Ranked within the top 10% of most-viewed papers published by the journal in 2024.]{style="color: #2e7d32;"}
+ 
+Nemetschek, D., Fortunel, C., Marcon, E., Auer, J., Badouard, V., Baraloto, C., **Boisseaux, M.**, Bonal, D., Coste, S., Dardevet, E., Heuret, P., Hietz, P., Levionnois, S., Maréchaux, I., Stahl, C., Vleminckx, J., Wanek, W., Ziegler, C., & Derroire, G. (2025). [Love thy neighbour? Tropical tree growth and its response to climate anomalies is mediated by neighbourhood hierarchy and dissimilarity in carbon- and water-related traits](https://doi.org/10.1111/ele.70028). *Ecology Letters*, 28(4), e70028.
+ 
+Schmitt, S., Fischer, F. J., Ball, J. G. C., Barbier, N., **Boisseaux, M.**, Bonal, D., Burban, B., Chen, X., Derroire, G., Lichstein, J. W., Nemetschek, D., Restrepo-Coupe, N., Saleska, S., Sellan, G., Verley, P., Vincent, G., Ziegler, C., Chave, J., & Maréchaux, I. (2025). [TROLL 4.0: representing water and carbon fluxes, leaf phenology, and intraspecific trait variation in a mixed-species individual-based forest dynamics model – Part 2: Model evaluation for two Amazonian sites](https://doi.org/10.5194/gmd-18-5205-2025). *Geoscientific Model Development*, 18, 5205–5243.
+ 
+### 2024
+ 
+**Boisseaux, M.**, Troispoux, V., Bordes, A., Cazal, J., Cazal, S.-O., Coste, S., Stahl, C., & Schimann, H. (2024). [Are plant traits drivers of endophytic communities in seasonally flooded tropical forests?](https://doi.org/10.1002/ajb2.16366) *American Journal of Botany*, 111(12), e16366.
+ 
+Nemetschek, D., Derroire, G., Marcon, E., Aubry-Kientz, M., Auer, J., Badouard, V., Baraloto, C., Bauman, D., Le Blaye, Q., **Boisseaux, M.**, Bonal, D., Coste, S., Dardevet, E., Heuret, P., Hietz, P., Levionnois, S., Maréchaux, I., McMahon, S. M., Stahl, C., Vleminckx, J., Wanek, W., Ziegler, C., & Fortunel, C. (2024). [Climate anomalies and neighbourhood crowding interact in shaping tree growth in old-growth and selectively logged tropical forests](https://doi.org/10.1111/1365-2745.14256). *Journal of Ecology*, 112(3), 590–612.
+ 
+### 2023
+ 
+**Boisseaux, M.**, & Schmitt, S. (2023). [Higher local intra- than inter-specific variability in water- and carbon-related leaf traits among Neotropical tree species](https://doi.org/10.1093/aob/mcad042). *Annals of Botany*, 131(5), 801–811.
+ 
+## Book
+ 
+**Boisseaux, M.**, & Iglesias, A. (2022). Servizo de Publicacións, Universidade de Vigo. ISBN 978-84-8158-940-5. [The multidimensionality of the plant: An art and ecophysiology approach to the comprehension of Amazonian tree seedlings](https://secretaria.uvigo.gal/uv/web/publicaciones/public/show/387)

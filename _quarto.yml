@@ -16,12 +16,12 @@ website:
         text: Publications
       - href: talks.qmd
         text: Talks
-      - href: courses.qmd
-        text: Courses
+      - href: teaching.qmd
+        text: Teaching & supervision
       - href: cv.qmd
         text: CV
-      - href: contact.qmd
-        text: Contact
+      - href: art-science.qmd
+        text: Art & Science
 
 format:
   html:

@@ -1,10 +1,5 @@
 /* css styles */
-/* Titres en noir */
-h1, h1.title, h2 {
-  color: #000000;
-}
-
-/* Sous-titres en gris */
-.quarto-title .subtitle, p.subtitle, h3, h4 {
-  color: #6c757d;
-}
+h1, h1.title { color: #000000; }               /* titre de page */
+h2 { color: #343a40; }                         /* rubriques */
+h3 { color: #6c757d; }                         /* années, postes */
+.quarto-title .subtitle { color: #6c757d; }    /* sous-titre */

@@ -86,6 +86,7 @@ I also co-founded Petiole | Art and Ecology Lab with artist-researcher Antía Ig
 ::: {.column width="80%"}
 CNRS, UMR CEFE\
 *January 2026 – present · Montpellier, France*
+Supervisors: C. Violle & L. Mahaut
 :::
 ::::
 
@@ -97,6 +98,7 @@ CNRS, UMR CEFE\
 ::: {.column width="80%"}
 California State University, Scoffoni Lab\
 *October 2024 – December 2025 · USA*
+Supervisor: C. Scoffoni
 :::
 ::::
 
@@ -108,6 +110,7 @@ California State University, Scoffoni Lab\
 ::: {.column width="80%"}
 INRAE, UMR BIOGECO\
 *May 2024 – July 2024 · Bordeaux, France*
+Supervisor: H. Schimann
 :::
 ::::
 
@@ -120,6 +123,7 @@ INRAE, UMR BIOGECO\
 ::: {.column width="80%"}
 University of French Guiana, UMR EcoFoG\
 *2020 – 2023 · Kourou, French Guiana*
+Supervisors: H. Schimann, S. Coste, C. Stahl
 :::
 ::::
 
@@ -132,6 +136,37 @@ University of French Guiana, UMR EcoFoG\
 ::: {.column width="80%"}
 Office National des Forêts\
 *2019 – 2020 · Mayotte*
+Supervisors: J. Lartigue and A. Thongo
 :::
 ::::
 
+
+### Master thesis : Study of bacterial signals in the nitrogen-fixing symbiosis Casuarina/Frankia.
+::: {.columns}
+::: {.column width="20%"}
+![](img/ird.png){fig-alt="IRD logo" width="70%"}
+:::
+::: {.column width="80%"} 
+Supervisors: V. Hocher, D. Gully and A.Carre-Mlouka
+:::
+::::
+
+### Research internship : Transient expression of recombinant proteins in Nicotiana benthamina. 
+::: {.columns}
+::: {.column width="20%"}
+![](img/u-laval.png){fig-alt="U Laval logo" width="80%"}
+:::
+::: {.column width="80%"} 
+Supervisors: D. Michaud 
+:::
+::::
+
+### Internship : Maintenance of orchid greenhouses, laboratory work on orchid taxonomy. 
+::: {.columns}
+::: {.column width="20%"}
+![](img/lankester.png){fig-alt="Jardin Botanico de Lankester logo" width="70%"}
+:::
+::: {.column width="80%"} 
+Supervisors: F. Pupulin
+:::
+::::
