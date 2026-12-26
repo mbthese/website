@@ -1,4 +1,58 @@
 ---
-title: "Home"
+title: "Marion Boisseaux"
+subtitle: "Plant functional ecologist · CEFE-CNRS, Montpellier"
+about:
+  template: trestles
 ---
 
+## Biography
+
+::: {.clearfix}
+![](img/logo.jpeg){fig-alt="Portrait of Marion Boisseaux" style="float: left; width: 180px; height: 180px; object-fit: cover; border-radius: 50%; margin: 0 1.5rem 1rem 0;"}
+
+Hi! I'm Marion, a postdoctoral researcher in functional ecology at CEFE (CNRS) in Montpellier, France. I currently work on the functional ecology of alpine mountain grasslands and functional spaces of organisms.
+
+I completed my PhD in tropical ecology on the functional strategies and microbiota of tropical tree species in the context of climate change. I have since studied leaf hydraulics and thermal sensitivity in C3 and C4 grasses in California.
+:::
+
+## Interests
+
+- Plant functional ecology
+- Plant hydraulics and drought resilience
+- Tropical forests and alpine grasslands
+- Plant-associated microbiota
+- Climate change
+- Art and science
+
+## Education
+
+- **PhD in Tropical Ecology**, 2020–2023\
+  University of French Guiana, UMR EcoFoG
+- **Engineering degree, 3rd year: tropical forest ecosystems**, 2017–2018\
+  AgroParisTech, Montpellier
+- **Study semester (Erasmus)**, 2016\
+  Wageningen University, The Netherlands
+- **Engineering school, 1st and 2nd years: horticulture and landscaping**, 2015–2017\
+  Agrocampus-Ouest, Angers
+
+## Experience
+
+### Postdoctoral researcher: functional ecology of alpine grasslands
+CNRS, UMR CEFE\
+*January 2026 – present · Montpellier, France*
+
+### Postdoctoral researcher: plant hydraulics
+California State University, Scoffoni Lab\
+*October 2024 – December 2025 · USA*
+
+### Postdoctoral researcher: drought resilience of tropical trees
+INRAE, UMR BIOGECO\
+*May 2024 – July 2024 · Bordeaux, France*
+
+### PhD student: functional strategies and microbiota of tropical trees
+University of French Guiana, UMR EcoFoG\
+*2020 – 2023 · Kourou, French Guiana*
+
+### Development and environmental officer
+Office National des Forêts\
+*2019 – 2020 · Mayotte*
