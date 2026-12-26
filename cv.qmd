@@ -1,3 +1,6 @@
 ---
 title: "CV"
 ---
+
+Here you can find my CV: 
+[Download my CV (PDF)](img/CV_english.pdf)
